@@ -1,4 +1,5 @@
 package com.tickets.core
+
 import java.math.BigDecimal
 
 data class Station(
@@ -6,5 +7,5 @@ data class Station(
     var singlePrice: BigDecimal,
     var returnPrice: BigDecimal,
     var salesCount: Int = 0,
-    var takings: BigDecimal = BigDecimal.ZERO.setScale(2)
+    var takings: BigDecimal = BigDecimal.ZERO
 )
